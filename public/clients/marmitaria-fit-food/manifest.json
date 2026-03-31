@@ -1,0 +1,12 @@
+{
+  "client": "marmitaria-fit-food",
+  "version": "2026-03-31.1",
+  "files": {
+    "tracking": "/clients/marmitaria-fit-food/marmitaria-tracking.js",
+    "loader": "/clients/marmitaria-fit-food/loader.html"
+  },
+  "notes": [
+    "PDP e carrinho usam contexto nativo da loja.",
+    "view_item_list e select_item ainda dependem de groupToDefaultSku se a listagem só expuser SKU pai."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "mktnow-gtm-loja-integrada",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Assets estaticos de tracking para lojas Loja Integrada",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "PORT=8080 node server.js"
+  },
+  "keywords": [
+    "gtm",
+    "loja-integrada",
+    "tracking",
+    "google-tag-manager"
+  ],
+  "author": "MktNow",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
