@@ -3,13 +3,13 @@ steps:
     args:
       - build
       - -t
-      - ${_IMAGE}
+      - gcr.io/${PROJECT_ID}/mktnow-gtm-loja-integrada
       - .
 
   - name: gcr.io/cloud-builders/docker
     args:
       - push
-      - ${_IMAGE}
+      - gcr.io/${PROJECT_ID}/mktnow-gtm-loja-integrada
 
   - name: gcr.io/google.com/cloudsdktool/cloud-sdk
     entrypoint: gcloud
@@ -18,7 +18,7 @@ steps:
       - deploy
       - ${_SERVICE}
       - --image
-      - ${_IMAGE}
+      - gcr.io/${PROJECT_ID}/mktnow-gtm-loja-integrada
       - --region
       - ${_REGION}
       - --platform
@@ -28,7 +28,6 @@ steps:
 substitutions:
   _SERVICE: mktnow-gtm-loja-integrada
   _REGION: southamerica-east1
-  _IMAGE: gcr.io/$PROJECT_ID/mktnow-gtm-loja-integrada
 
 options:
   logging: CLOUD_LOGGING_ONLY
